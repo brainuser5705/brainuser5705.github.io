@@ -3,7 +3,7 @@ base-title: What is CORS?
 base-description: what does it mean
 time: May 27, 2025
 
-draft: true
+draft: false
 ---
 
 ## What is CORS?

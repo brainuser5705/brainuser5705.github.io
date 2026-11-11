@@ -1,3 +1,17 @@
+#2026년 11월 11일
+
+오늘 빼빼로 데이예요.
+
+I've been on and off Korean since the last update and was not at all thinking about the "new plan" I laid out in my previous post, but in retrospect, I've been following that new approach pretty closely.
+
+Studying one-word vocab cards was a real pain and the card creation process was taking the fun out of it. So I've employed Claude to make me a custom tool that does it all for me. It uses `yt-dlp` and `ffmpeg` to download the podcast video, cut the audio based on the subtitle timestamps, and connect to Anki Connect to automatically create the card deck for me. All I have to do is review the cards, delete any that are not needed and add the necessary transcription/definitions for me. This is 100000 times better than the manual work I was doing before.
+
+I would say that I can understand 70% of the beginner videos, mainly the vocab is what I need to work on. It's a bit boring honestly since it's just a podcast talking about random topics, but...gotta trust the process. I also found another channel that is gameplay but in comprehensive beginner Korean. I'm trying to get to the intermediate level where they start talking about more in depth about the topic, so that's my goal.
+
+Before this, I was kind of hung up on not actually using my Korean by speaking to actual Korean people in real-life situations so I calmed my nerves enough to talk to some Korean workers at a local store on 3 separate occasions and was able to get some conversation in. I was thinking for it to be a regular routine where I go to the store and strike up a conversation... but I honestly don't what to talk about each time I go and my social anxiety is not up for that... so maybe when I learn more Korean and can converse longer, I'll try again.
+
+Will update again in ~2 months when I finish all the beginner videos.
+
 #2026 년 5월 19일
 
 Well I got an injury the day before the exam...so I did not take it.
