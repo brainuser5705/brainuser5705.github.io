@@ -1,6 +1,5 @@
 ---
-base-title: (unfinished) http server from scratch
-base-description: logging my process
+base-title: http server from scratch (unfinished) 
 time: 2024-03
 tags: c
 ---

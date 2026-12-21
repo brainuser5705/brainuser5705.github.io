@@ -1,4 +1,17 @@
-#2026년 11월 11일
+# Dec 21, 2026 <span class="entry-subtitle">Finishing "Korean Grammar in Use Beginning" book finally</span> {#d-2026-12-21}
+
+**Goal**: Finish all the chapters!
+
+- ~1 chapter a day
+- No Anki! (if I see this card one more time...)
+    - Spreadsheet for vocabulary
+    - Master doc for grammar, questions
+
+<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTw4DDDxEscozMYRuIA9JLwZHM9zHb_gbCHTGR4i1orvmIvKE7PuOz1jKY1ZrqAhvE-7WezTVXutchD/pubhtml?widget=true&amp;headers=false"></iframe>
+
+<iframe src="https://docs.google.com/document/d/e/2PACX-1vQDpF1AF5mwTpqRv-YJoNofvNQNbjxxhY_MjzcozebQugWVM6l_njqrhs92NgMPNX9u8YylyW2m2LIL/pub?embedded=true"></iframe>
+
+# Nov 11, 2026 {#d-2026-11-11}
 
 오늘 빼빼로 데이예요.
 
@@ -10,9 +23,7 @@ I would say that I can understand 70% of the beginner videos, mainly the vocab i
 
 Before this, I was kind of hung up on not actually using my Korean by speaking to actual Korean people in real-life situations so I calmed my nerves enough to talk to some Korean workers at a local store on 3 separate occasions and was able to get some conversation in. I was thinking for it to be a regular routine where I go to the store and strike up a conversation... but I honestly don't what to talk about each time I go and my social anxiety is not up for that... so maybe when I learn more Korean and can converse longer, I'll try again.
 
-Will update again in ~2 months when I finish all the beginner videos.
-
-#2026 년 5월 19일
+# May 19, 2026 {#d-2026-05-19}
 
 Well I got an injury the day before the exam...so I did not take it.
 
@@ -37,20 +48,18 @@ It's better to do it than not, so a daily schedule is the most beneficial for me
 - doing pure Anki from premade decks as a supplement
 - resorting to beginner content if native content is too hard
 
-# 2026년 3월 1일
+# Mar 01, 2026 {#d-2026-03-01}
 
 I registered for the TOPIK I exam!
 
-# 2025년 9월 3일 
-## Laziness
+# Sep 03, 2025 <span class="entry-subtitle">Laziness</span> {#d-2025-09-03}
 Anki is just too easy to fallback on! I've been learning the same 20-30 words for pretty much a month now. These words were taken mostly from Choisusu's podcast and the Korean for Intermediates (not really intermediate level tho) book. Since I only use one context sentence, it's relatively easy to remember which word goes with which sentence. If I were to able try to use it in a sentence, miserable failure will follow.
 
 I should output more, use the words that I learn. Because that makes it easier to remember, and I am also practicing stringing the words into actual sentences. Plus it's a new activity to make things more fun. The problem is that I am way too lazy to do that. 30 Anki cards a day already suck what remaining energy I have left.
 
 There's actually so much more I should be doing if I want to improve beyond building a vocab of 30 words per month...
 
-# 2025년 8월 31일 
-## Consistent...but no progress
+# Aug 31, 2025 <span class="entry-subtitle">Consistent...but no progress</span> {#d-2025-08-31}
 
 {% include korean_img.html src="anki-streak.png" alt="Testing" %}
 
@@ -60,15 +69,13 @@ It doesn't really call for any celebrations because in all honesty, my Korean ha
 
 Perhaps I need more context, dedicate more time to study, immerse more...just do more in general. So I'm gonna take some time to reflect and write down my new "routine" in the next update.
 
-# 2025년 7월 29일 
-## A simple tracker
+# Jul 29, 2025 <span class="entry-subtitle">A simple tracker</span> {#d-2025-07-29}
 
 <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQhnz20njajsi_1fAmHO4MRlrepxAPtOqINZVQHuRO3rI3hF1Tkf49_d85Ea3hF4DI4kPGTzwdE2BGX/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false"></iframe>
 
 [Link to webpage version](https://docs.google.com/spreadsheets/d/e/2PACX-1vQhnz20njajsi_1fAmHO4MRlrepxAPtOqINZVQHuRO3rI3hF1Tkf49_d85Ea3hF4DI4kPGTzwdE2BGX/pubhtml?gid=0&single=true)
 
-# 2025년 7월 7일 
-## A snapshot of the setup
+# Jul 07, 2025 <span class="entry-subtitle">A snapshot of the setup</span> {#d-2025-07-07}
 
 {% include korean_img.html src="study-setup.png" %}
 
@@ -76,8 +83,7 @@ Been pretty slow. I was writing down the lines as I went and then going back to 
 
 Since there isn't necessarily an outline of vocabulary and grammar to study, I have been pretty selective with the snippets. Only if I know I won't remember it or if I want to train my ears more to recognize that word/grammar, will I add it to Anki.
 
-# 2025년 7월 4일 
-## Celebrating America's birthday with a korean log update
+# Jul 04, 2025 <span class="entry-subtitle">Celebrating America's birthday with a korean log update</span> {#d-2025-07-04}
 
 My previous approach was very flashcard-heavy. I was using the pre-made deck from the creator of the Korean Fluency blog (plus my own modifications) and it worked pretty well. All I had to do with study the cards of the day and I would be "making progress". Well, my long term memory is 💩 so I found that I was reviewing the same cards over and over again, especially after long breaks. I could not recall cards that were supposedly "mastered".
 
@@ -87,33 +93,30 @@ I am still making flashcards. First I listen, shadow and write down the line in 
 
 It's a slower approach in that I won't be learning new vocab frequently. Also my brain shuts down after 3-4 pages of the dialogue so I can't really "lock in". But I definitely feel my listening is getting better and it's more productive in the long run since I am hitting listening, vocabulary, grammar and repetition at the same time.
 
-
-# 2025년 6월 28일 
-## MASSIVE UPDATEEEEE
+<div class="archive" >
+# Jun 28, 2025 <span class="entry-subtitle">MASSIVE UPDATEEEEE</span> {#d-2025-06-28}
 
 Guess wat? I actually didn't do anything I said I would lolol - I took a long vacation and did Anki for a few days, then just dropped everything eventually.
 
 I'm back now.
 
-# 2025년 5월 16일 
-## You know what, let's just go all in
+# May 16, 2025 <span class="entry-subtitle">You know what, let's just go all in</span> {#d-2025-05-16}
 
 I'm changing my mind. Let's just do full immersion. I was thinking...at what point of my life am I going to have the most free time than now? Probably never. So why don't I give it a shot. It's not going to be 100% Korean of course, but I'm going to dedicate a considerable amount of time (like ~4-5 hours a day) studying using the activities I listed in previous entries and adding some listening practice with Cloze Master.
 
-# 2025년 5월 16일 
-## Not much of an update, more so a personal note to self
+</div>
+
+# May 16, 2025 <span class="entry-subtitle">Not much of an update, more so a personal note to self</span> {#d-2025-05-16-2}
 
 Right now studying is pretty chill and straight forward. Do my Anki decks, get some grammar examples from the textbook, read webtoons (which I haven't got back into yet...) but I'm sparing my listening and writing a lot. One of the reasons is because those two are the hardest and I know it will take a considerable amount of energy from me. The only way is just to push, so I'll leave that after my 30 days of Anki.
 
 Otherwise it's all slowly but surely...
 
-# 2025년 5월 14일 
-## Looking for ways to optimize...
+# May 14, 2025 <span class="entry-subtitle">Looking for ways to optimize...</span> {#d-2025-05-14}
 
 I'm working on Anki now and it really seems like I cannot remember certain words even after seeing them 10+ times. It's always a matter of not knowing one of the characters that make up the word (e.g. 지_다 -> 지우다), or similar words with similar spelling (e.g. 뜨겁다 vs 따뜻하다). I think one factor would be inconsistency in studying. I'm going to study for one month straight everyday (one sitting everyday) and see if that fixes things. If not, then I'll probably start employing some of the templates that Fluent Forever suggested, maybe make specific hard-to-remember words analog, or some other technique. I also think I should start studying in reverse order. So far, I've only been studying with the picture and example sentence in the front. What if I try to "generate" the picture?
 
-# 2025년 5월 8일 
-## Time to lock in
+# May 08, 2025 <span class="entry-subtitle">Time to lock in</span> {#d-2025-05-08}
 
 Done with finals (and university). Cut the max reviews to 20 cards but 50 per deck is too intense getting back into it.
 
@@ -125,8 +128,7 @@ In the last update, I said I want to start integrating grammar and more input. I
 
 I'm going to stick with input for now.
 
-# 2025년 4월 29일 
-## End of the semester Brief update
+# Apr 29, 2025 <span class="entry-subtitle">End of the semester Brief update</span> {#d-2025-04-29}
 
 Took a long break from Anki, but getting back into it now (I have 50+ reviews stacked up).
 
@@ -138,8 +140,7 @@ There are many philosophies out there about language learning. Because I have pr
 
 I'm pretty excited to get the momentum going.
 
-# 2025년 4월 3일 
-## Some more deep diving in to IPA
+# Apr 03, 2025 <span class="entry-subtitle">Some more deep diving in to IPA</span> {#d-2025-04-03}
 
 Read a bit more about Korean phonology on Wikipedia and found some interesting facts that would help with the pronunicaiton. Note I am not using the correct linguistic terms for this.
 
@@ -149,8 +150,7 @@ Read a bit more about Korean phonology on Wikipedia and found some interesting f
 
 Also because I have no sense of responsbility for my academics, I spent a good chunk of time fixing up my Anki cards. They're cleaner now, and I found a neat add-on that resizes the pictures when I paste them. So no more ugly cards! Now if I would just study them...
 
-# 2025년 3월 23일 
-## Fluent Forever and IPA!
+# Mar 23, 2025 <span class="entry-subtitle">Fluent Forever and IPA!</span> {#d-2025-03-23}
 
 Spent basically the entire day learning how to decipher IPA symbols. I think I got the basics down for consonants and vowels in terms of how the charts work. It's pretty awesome how linguists were able to compile all of this, but holy cow did they go ham. Just the amount of terminology and possible combinations and categories is mind-boggling.
 

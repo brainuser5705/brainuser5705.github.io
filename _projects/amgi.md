@@ -1,6 +1,6 @@
 ---
 base-title: 암기 (Ahmgi)
-base-description: Chrome extension to automate flashcard creation with Anki
+base-description: Chrome extension to automate flashcard creation with Anki made at hackathon
 
 time: 2025-03
 tag: js

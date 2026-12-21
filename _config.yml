@@ -14,12 +14,10 @@ defaults:
       type: "projects"
     values:
       layout: "project-page"
-      styles: "project-page"
       base-backlink: "/#projects"
   - scope:
       path: ""
       type: "writings"
     values:
       layout: "writing-page"
-      styles: "writing-page"
       base-backlink: "/#writings"

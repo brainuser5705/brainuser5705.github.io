@@ -2,51 +2,51 @@
 <html lang="en">
 
 <head>
-    <!-- Required meta tech -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&family=Noto+Sans+KR:wght@300..700&display=swap"
+        rel="stylesheet">
 
     <!-- Stylesheets -->
     <link rel="stylesheet" href="/assets/scss/base.css">
     
-    <link rel="stylesheet" href="/assets/scss/project-page.css">
-    
 
-    <!-- Font style -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Noto+Sans+KR:wght@100..900&display=swap"
-        rel="stylesheet">
-
+    <link rel="icon" href="/assets/images/poochie.png">
     <title>Spotify Discography Breakdown</title>
 </head>
 
-<body>
-    <main>
-        <div id="header">
-            <div id="header-top">
-                <!-- depending on the page yaml, link back to projects or writings -->
-                <a href="/#projects" id="header-link"><img id="base-icon" src=/assets/images/poochie.png /></a>
-                <nav id="header-nav">
-                    <ul>
-                        <li><a href="/#projects">Code Projects</a></li>
-                        <li><a href="/#writings">Writings</a></li>
-                        <li><a href="/korean-log.html">Learning Korean Log</a></li>
-                    </ul>
-                </nav>
-            </div>
-            <div id="header-container">
-                <div id="base-title">Spotify Discography Breakdown</div>
-                <div id="base-description">
-                    MERN web application to see the trends of your favorite artist's songs using Spotify analysis features
-                </div>
-            </div>
-        </div>
-        <div id="main-content">
-            
 
-<h2 id="prototype-v2">Prototype V2</h2>
+<body class="page">
+    <nav class="page-nav" id="page-nav" aria-hidden="true">
+        <div class="page-nav-inner">
+            <a href="/#projects" class="page-back" tabindex="-1">← Back</a>
+            <span class="page-nav-sep">·</span>
+            <span class="page-nav-title">Spotify Discography Breakdown</span>
+        </div>
+    </nav>
+
+    <div class="page-top">
+        <a href="/#projects" class="page-back-top">← Back</a>
+    </div>
+
+    <article class="page-card">
+        <header class="page-header">
+            <h1 class="page-title">Spotify Discography Breakdown</h1>
+            
+            <p class="page-description">MERN web application to see the trends of your favorite artist's songs using Spotify analysis features</p>
+            
+            
+            <p class="page-meta">Jul 2023</p>
+            
+        </header>
+
+        <div id="main-content">
+            <h2 id="prototype-v2">Prototype V2</h2>
 <iframe src="https://www.youtube.com/embed/GxgNngQrhXI?si=Ntf4jHq5O2glGJ9e" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe>
 
 <h2 id="prototype-v1">Prototype V1</h2>
@@ -54,7 +54,20 @@
 
 
         </div>
-    </main>
+    </article>
+    <script>
+        (function () {
+            var nav = document.getElementById("page-nav");
+            var header = document.querySelector(".page-header");
+            if (!nav || !header || !("IntersectionObserver" in window)) return;
+            new IntersectionObserver(function (entries) {
+                var past = !entries[0].isIntersecting && entries[0].boundingClientRect.bottom < 0;
+                nav.classList.toggle("visible", past);
+                nav.setAttribute("aria-hidden", past ? "false" : "true");
+                nav.querySelector("a").tabIndex = past ? 0 : -1;
+            }).observe(header);
+        })();
+    </script>
 </body>
 
 </html>

@@ -1,32 +1,28 @@
-{% assign projects = site.projects | sort: "time" | reverse %}
+{% assign projects = site.projects | where_exp: "p", "p.current != true" | sort: "time" | reverse %}
 
-{% for project in projects %}
-<div class="project-item">
-    <div>
-        <div class="name"><a href="{{ project.url }}">{{ project.base-title }}</a></div>
-        <div class="content">
-            <div class="description">
-                {{ project.base-description }}
+<ul class="project-list">
+    {% for project in projects %}
+    {% assign tags = project.tags | default: project.tag %}
+    <li class="project-item">
+        <a href="{{ project.url }}" class="project-link">
+            {% if project.img %}
+            <div class="project-thumb">
+                <img src="/projects/imgs/{{ project.img }}" alt="" loading="lazy">
             </div>
-            <div class="links">
-                {% if project.external %}
-                <button>
-                    <a href="{{ project.external }}" target="_blank">Try it out!</a>
-                </button>
+            {% endif %}
+            <div class="project-text">
+                <div class="project-name">{{ project.base-title }}</div>
+                {% if project.base-description %}
+                <div class="project-description">{{ project.base-description }}</div>
                 {% endif %}
+                <div class="project-meta">
+                    {{ project.time | append: "-01" | date: "%b %Y" }}{% if tags %} · {{ tags | join: ", " }}{% endif %}
+                </div>
             </div>
-            <div class="tech">
-                {% if project.tags %}
-                Built in {{ project.time }} with
-                {% for tag in project.tags %}
-                <span class="tag">{{ tag }}</span>
-                {% endfor %}
-                {% endif %}
-            </div>
-        </div>
-    </div>
-    {% if project.img %}
-    <img src="./projects/imgs/{{ project.img }}" />
-    {% endif %}
-</div>
-{% endfor %}
+        </a>
+        {% if project.external %}
+        <a href="{{ project.external }}" target="_blank" class="project-external">Try it ↗</a>
+        {% endif %}
+    </li>
+    {% endfor %}
+</ul>

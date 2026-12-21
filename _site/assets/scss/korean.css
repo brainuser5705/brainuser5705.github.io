@@ -4,22 +4,52 @@
 #main-content h1 {
   padding-top: 2em;
   clear: left;
+  scroll-margin-top: 24px;
+}
+#main-content .entry-subtitle {
+  margin-left: 10px;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0;
+  color: #a1a1aa;
+}
+#main-content h1:not(:first-child) {
+  margin-top: 0;
+}
+#main-content h1:not(:first-child)::before {
+  content: "";
+  display: block;
+  width: 32px;
+  margin: 0 auto 2em;
+  border-top: 1px solid #000;
 }
 #main-content p {
   font-size: 1em;
 }
+#main-content iframe {
+  border: 0.5px solid #000;
+  padding: 1em;
+}
 
-.korean-img .float {
-  float: left;
+.korean-img {
+  text-align: center;
 }
 .korean-img img {
   max-width: 100%;
+}
+.korean-img .float {
+  float: left;
   margin-right: 1em;
 }
 
 iframe {
   height: 300px;
   width: 100%;
+}
+
+.archive {
+  display: none;
 }
 
 /*# sourceMappingURL=korean.css.map */

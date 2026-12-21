@@ -1,17 +1,19 @@
-{% assign writings = site.writings | sort:"time" | reverse %}
+{% assign writings = site.writings | sort: "time" | reverse %}
 
-{% for writing in writings %}
-<div class="writing-item">
-    <div class="content">
+<ul class="writing-list">
+    {% for writing in writings %}
+    <li class="writing-item">
         <a href="{{ writing.url }}">
-            {{ writing.base-title }}
+            <span class="writing-text">
+                <span class="writing-name">
+                    {{ writing.base-title }}
+                </span>
+                {% if writing.base-description %}
+                <span class="writing-description">{{ writing.base-description | markdownify | strip_html }}</span>
+                {% endif %}
+            </span>
+            {% if writing.time %}<span class="writing-time">{{ writing.time | append: "-01" | date: "%b %Y" }}</span>{% endif %}
         </a>
-        <div class="description">
-            {{ writing.base-description }}
-        </div>
-        <div class="time">
-            {{ writing.time }}
-        </div>
-    </div>
-</div>
-{% endfor %}
+    </li>
+    {% endfor %}
+</ul>

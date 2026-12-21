@@ -9,23 +9,52 @@
         // padding instead of margin because of indefinite size of include component's div
         padding-top: 2em;
         clear: left;
+        scroll-margin-top: 24px;
+    }
+
+    // Entry subtitle, inline after the date
+    .entry-subtitle {
+        margin-left: 10px;
+        font-size: 16px;
+        font-weight: 400;
+        font-style: italic;
+        letter-spacing: 0;
+        color: #a1a1aa;
+    }
+
+    // Small centered dash between entries (every entry heading but the first)
+    h1:not(:first-child) { margin-top: 0; }
+
+    h1:not(:first-child)::before {
+        content: "";
+        display: block;
+        width: 32px;
+        margin: 0 auto 2em;
+        border-top: 1px solid #000;
     }
 
     p {
         font-size: 1em;
     }
+
+    // Nested under #main-content to override base.scss's `border: 0`
+    iframe {
+        border: 0.5px solid #000;
+        padding: 1em;
+    }
 }
 
 // Refers to the include korean-img component
 .korean-img {
+    text-align: center;
+
+    img {
+        max-width: 100%;
+    }
 
     // Added to images as a class
     .float {
         float: left;
-    }
-
-    img {
-        max-width: 100%;
         margin-right: 1em;
     }
 
@@ -34,4 +63,9 @@
 iframe {
     height: 300px;
     width: 100%;
+}
+
+// Archived log entries (each wrapped in <div class="archive"> in _includes/korean.md)
+.archive {
+    display: none;
 }

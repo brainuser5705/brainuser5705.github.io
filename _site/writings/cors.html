@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&family=Noto+Sans+KR:wght@300..700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/assets/scss/base.css">
+    
+
+    <link rel="icon" href="/assets/images/poochie.png">
+    <title>What is CORS?</title>
+</head>
+
+
+<body class="page">
+    <nav class="page-nav" id="page-nav" aria-hidden="true">
+        <div class="page-nav-inner">
+            <a href="/#writings" class="page-back" tabindex="-1">← Back</a>
+            <span class="page-nav-sep">·</span>
+            <span class="page-nav-title">What is CORS?</span>
+        </div>
+    </nav>
+
+    <div class="page-top">
+        <a href="/#writings" class="page-back-top">← Back</a>
+    </div>
+
+    <article class="page-card">
+        <header class="page-header">
+            <h1 class="page-title">What is CORS?</h1>
+            
+            <p class="page-description">what does it mean</p>
+            
+            
+            <p class="page-meta">May 2025</p>
+            
+        </header>
+
+        <div id="main-content">
+            <h2 id="what-is-cors">What is CORS?</h2>
+
+<ul>
+  <li>Stands for <em>Cross Origin Resource Sharing</em></li>
+  <li>It is a safety mechanism from the browser to ensure that the outgoing requests are from the same domain. If the frontend is on <code class="language-plaintext highlighter-rouge">http://localhost:4200</code>, then the API that it requests from should also be on <code class="language-plaintext highlighter-rouge">http://localhost:4200</code>.</li>
+  <li>Getting a CORS error doesn’t necessarily mean that your API server is failing. The server could have very well received the request and successfully sent a response, but the browser will block it from entering back into the frontend.</li>
+</ul>
+
+<h2 id="what-are-the-sequence-of-checks-performed-by-cors">What are the sequence of checks performed by CORS?</h2>
+<ol>
+  <li>A request to the API server is made from the frontend.</li>
+  <li>The browser will send a <em>preflight</em> <code class="language-plaintext highlighter-rouge">OPTIONS</code> request to check if the origin (of the API) is allowed.</li>
+  <li>The API server will read the request <code class="language-plaintext highlighter-rouge">Origin</code> header to see if it allows a request from the frontend.</li>
+  <li>The API server approves and must respond back to the frontend with the proper headers:
+    <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code> Access-Control-Allow-Origin: &lt;frontend-url&gt;
+ Access-Control-Allow-Origin: *
+</code></pre></div>    </div>
+  </li>
+</ol>
+
+<h2 id="exceptions">Exceptions</h2>
+
+<p>If the request contains any custom headers (e.g. <code class="language-plaintext highlighter-rouge">Authorization</code>, <code class="language-plaintext highlighter-rouge">Content-Type: application/json</code>), then the browser send the preflight <code class="language-plaintext highlighter-rouge">OPTIONS</code>.</p>
+
+<p>The <code class="language-plaintext highlighter-rouge">Access-Control-Allow-Origin</code> must return exact frontend origin. There must also be <code class="language-plaintext highlighter-rouge">Access-Control-Allow-Headers: &lt;list of headers&gt;</code>.</p>
+
+<h2 id="solutions-for-cors">Solutions for CORS</h2>
+<ol>
+  <li>Avoid direct API requests made in the frontend (browser code). Migrate the calls to a backend server.</li>
+  <li>Add a proxy to your frontend. It will wrap the external API call with a call made to the local domain.</li>
+  <li>Configure the API gateway to inject the CORS response header (include the <code class="language-plaintext highlighter-rouge">Allow-Origin</code>) before returning to browser.</li>
+</ol>
+
+
+        </div>
+    </article>
+    <script>
+        (function () {
+            var nav = document.getElementById("page-nav");
+            var header = document.querySelector(".page-header");
+            if (!nav || !header || !("IntersectionObserver" in window)) return;
+            new IntersectionObserver(function (entries) {
+                var past = !entries[0].isIntersecting && entries[0].boundingClientRect.bottom < 0;
+                nav.classList.toggle("visible", past);
+                nav.setAttribute("aria-hidden", past ? "false" : "true");
+                nav.querySelector("a").tabIndex = past ? 0 : -1;
+            }).observe(header);
+        })();
+    </script>
+</body>
+
+</html>

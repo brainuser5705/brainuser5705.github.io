@@ -1,0 +1,23 @@
+{% assign current = site.projects | where: "current", true | sort: "time" | reverse %}
+
+<ul class="writing-list current-list">
+    <li class="writing-item">
+        <a href="/korean-log">
+            <span class="writing-text">
+                <span class="writing-name">I'm (very slowly) learning Korean!</span>
+            </span>
+        </a>
+    </li>
+    {% for project in current %}
+    <li class="writing-item">
+        <a href="{{ project.url }}">
+            <span class="writing-text">
+                <span class="writing-name">{{ project.base-title }}</span>
+                {% if project.base-description %}
+                <span class="writing-description">{{ project.base-description | markdownify | strip_html }}</span>
+                {% endif %}
+            </span>
+        </a>
+    </li>
+    {% endfor %}
+</ul>

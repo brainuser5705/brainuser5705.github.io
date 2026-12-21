@@ -2,9 +2,15 @@
 <html lang="en">
 
 <head>
-    <!-- Required meta tech -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&family=Noto+Sans+KR:wght@300..700&display=swap"
+        rel="stylesheet">
 
     <!-- Stylesheets -->
     <link rel="stylesheet" href="/assets/scss/base.css">
@@ -12,346 +18,227 @@
     <link rel="stylesheet" href="/assets/scss/index.css">
     
 
-    <!-- Font style -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Noto+Sans+KR:wght@100..900&display=swap"
-        rel="stylesheet">
-
-    <title>Hi, it's Ashley!</title>
+    <link rel="icon" href="/assets/images/poochie.png">
+    <title>Hi, I'm Ashley!</title>
 </head>
 
-<body>
-    <main>
-        <div id="header">
-            <div id="header-top">
-                <!-- depending on the page yaml, link back to projects or writings -->
-                <a href="/" id="header-link"><img id="base-icon" src=/assets/images/poochie.png /></a>
-                <nav id="header-nav">
-                    <ul>
-                        <li><a href="/#projects">Code Projects</a></li>
-                        <li><a href="/#writings">Writings</a></li>
-                        <li><a href="/korean-log.html">Learning Korean Log</a></li>
-                    </ul>
-                </nav>
-            </div>
-            <div id="header-container">
-                <div id="base-title">Hi, it's Ashley!</div>
-                <div id="base-description">
-                    I'm from Brooklyn, studied CS at RIT in Rochester, and currently working in Orlando! This website is my little dump of projects and other stuff.
+
+<body class="home">
+    <!-- Intro "modal": fills the first screen, the lists sit below it -->
+    <section class="hero">
+        <div class="hero-body">
+            <h1 class="hero-title">Hi, I'm Ashley!</h1>
+            <p class="hero-description">Welcome to my little website showcasing my projects and other random things.</p>
+        </div>
+
+        <a href="#index" class="hero-scroll">See what I'm up to ↓</a>
+    </section>
+
+    <main id="index" class="index">
+        <section class="current" id="current">
+    <h2 class="column-label">What I'm working on these days...</h2>
+    
+
+<ul class="writing-list current-list">
+    <li class="writing-item">
+        <a href="/korean-log">
+            <span class="writing-text">
+                <span class="writing-name">I'm (very slowly) learning Korean!</span>
+            </span>
+        </a>
+    </li>
+    
+    <li class="writing-item">
+        <a href="/projects/language-diary.html">
+            <span class="writing-text">
+                <span class="writing-name">Language Diary</span>
+                
+                <span class="writing-description">An end-to-end full-stack project
+</span>
+                
+            </span>
+        </a>
+    </li>
+    
+</ul>
+
+</section>
+
+<section class="column" id="projects">
+    <h2 class="column-label">Projects <span class="column-subtitle">old projects that not particularly exciting, but something to show for</span></h2>
+    
+
+<ul class="project-list">
+    
+    
+    <li class="project-item">
+        <a href="/projects/amgi.html" class="project-link">
+            
+            <div class="project-text">
+                <div class="project-name">암기 (Ahmgi)</div>
+                
+                <div class="project-description">Chrome extension to automate flashcard creation with Anki made at hackathon</div>
+                
+                <div class="project-meta">
+                    Mar 2025 · js
                 </div>
             </div>
-        </div>
-        <div id="main-content">
-            <h2 id="projects">Code Projects</h2>
-
-<p>The projects worthy of seeing the light of day… (<a href="https://github.com/brainuser5705">my Github</a> for the rest)</p>
-
-<div class="project-item">
-    <div>
-        <div class="name"><a href="/projects/haskell.html">99 Problems in Haskell</a></div>
-        <div class="content">
-            <div class="description">
-                functional programming practice
-            </div>
-            <div class="links">
-                
-            </div>
-            <div class="tech">
-                
-                Built in 2025-11 with
-                
-                <span class="tag">haskell</span>
-                
-                
-            </div>
-        </div>
-    </div>
-    
-</div>
-
-<div class="project-item">
-    <div>
-        <div class="name"><a href="/projects/rainy_atelier.html">Rainy Atelier</a></div>
-        <div class="content">
-            <div class="description">
-                An art portfolio showcasing the work of Jenny Lin
-            </div>
-            <div class="links">
-                
-                <button>
-                    <a href="https://rainyatelier.netlify.app/" target="_blank">Try it out!</a>
-                </button>
-                
-            </div>
-            <div class="tech">
-                
-                Built in 2025-07 with
-                
-                <span class="tag">astro strapi jamstack</span>
-                
-                
-            </div>
-        </div>
-    </div>
-    
-    <img src="./projects/imgs/rainy_atelier.png" />
-    
-</div>
-
-<div class="project-item">
-    <div>
-        <div class="name"><a href="/projects/amgi.html">암기 (Ahmgi)</a></div>
-        <div class="content">
-            <div class="description">
-                Chrome extension to automate flashcard creation with Anki
-            </div>
-            <div class="links">
-                
-            </div>
-            <div class="tech">
-                
-                Built in 2025-03 with
-                
-                <span class="tag">js</span>
-                
-                
-            </div>
-        </div>
-    </div>
-    
-</div>
-
-<div class="project-item">
-    <div>
-        <div class="name"><a href="/projects/http-server-from-scratch.html">(unfinished) http server from scratch</a></div>
-        <div class="content">
-            <div class="description">
-                logging my process
-            </div>
-            <div class="links">
-                
-            </div>
-            <div class="tech">
-                
-                Built in 2024-03 with
-                
-                <span class="tag">c</span>
-                
-                
-            </div>
-        </div>
-    </div>
-    
-</div>
-
-<div class="project-item">
-    <div>
-        <div class="name"><a href="/projects/small-arduino-programs.html">very basic arduino programs</a></div>
-        <div class="content">
-            <div class="description">
-                simons says, automatic dog feeder
-            </div>
-            <div class="links">
-                
-            </div>
-            <div class="tech">
-                
-                Built in 2024-02 with
-                
-                <span class="tag">arduino</span>
-                
-                
-            </div>
-        </div>
-    </div>
-    
-    <img src="./projects/imgs/arduino.png" />
-    
-</div>
-
-<div class="project-item">
-    <div>
-        <div class="name"><a href="/projects/spotify-music-visualization.html">Spotify Discography Breakdown</a></div>
-        <div class="content">
-            <div class="description">
-                MERN web application to see the trends of your favorite artist's songs using Spotify analysis features
-            </div>
-            <div class="links">
-                
-            </div>
-            <div class="tech">
-                
-                Built in 2023-07 with
-                
-                <span class="tag">nodejs</span>
-                
-                <span class="tag">mongodb</span>
-                
-                <span class="tag">react</span>
-                
-                <span class="tag">expressjs</span>
-                
-                <span class="tag">d3</span>
-                
-                
-            </div>
-        </div>
-    </div>
-    
-    <img src="./projects/imgs/spotify.png" />
-    
-</div>
-
-<div class="project-item">
-    <div>
-        <div class="name"><a href="/projects/interactive-country-name.html">Interactive Country Name</a></div>
-        <div class="content">
-            <div class="description">
-                interactive map for country names in different languages with grammatical genders
-            </div>
-            <div class="links">
-                
-                <button>
-                    <a href="/interaktiv-landernamen" target="_blank">Try it out!</a>
-                </button>
-                
-            </div>
-            <div class="tech">
-                
-                Built in 2023-05 with
-                
-                <span class="tag">js</span>
-                
-                <span class="tag">d3</span>
-                
-                
-            </div>
-        </div>
-    </div>
-    
-    <img src="./projects/imgs/country.png" />
-    
-</div>
-
-<div class="project-item">
-    <div>
-        <div class="name"><a href="/personal-website">Personal Website</a></div>
-        <div class="content">
-            <div class="description">
-                Development timeline of my personal website
-            </div>
-            <div class="links">
-                
-            </div>
-            <div class="tech">
-                
-                Built in 2021-05 with
-                
-                <span class="tag">html/css</span>
-                
-                <span class="tag">php</span>
-                
-                <span class="tag">jekyll</span>
-                
-                
-            </div>
-        </div>
-    </div>
-    
-    <img src="./projects/imgs/website.png" />
-    
-</div>
-
-<h2 id="writings">Writings</h2>
-
-<div class="writing-item">
-    <div class="content">
-        <a href="/writings/custom-jekyll.html">
-            Customizing your Jekyll site
         </a>
-        <div class="description">
-            what to know when creating your Jekyll site
-        </div>
-        <div class="time">
-            Oct 23, 2025
-        </div>
-    </div>
-</div>
-
-<div class="writing-item">
-    <div class="content">
-        <a href="/writings/ricing.html">
-            A Ricing Coobook for MacOS
+        
+    </li>
+    
+    
+    <li class="project-item">
+        <a href="/projects/http-server-from-scratch.html" class="project-link">
+            
+            <div class="project-text">
+                <div class="project-name">http server from scratch (unfinished)</div>
+                
+                <div class="project-meta">
+                    Mar 2024 · c
+                </div>
+            </div>
         </a>
-        <div class="description">
-            neovim, oh-my-zsh
-        </div>
-        <div class="time">
-            Oct 22, 2025
-        </div>
-    </div>
-</div>
+        
+    </li>
+    
+    
+    <li class="project-item">
+        <a href="/projects/small-arduino-programs.html" class="project-link">
+            
+            <div class="project-thumb">
+                <img src="/projects/imgs/arduino.png" alt="" loading="lazy" />
+            </div>
+            
+            <div class="project-text">
+                <div class="project-name">very basic arduino programs</div>
+                
+                <div class="project-description">simons says, automatic dog feeder</div>
+                
+                <div class="project-meta">
+                    Feb 2024 · arduino
+                </div>
+            </div>
+        </a>
+        
+    </li>
+    
+    
+    <li class="project-item">
+        <a href="/projects/spotify-music-visualization.html" class="project-link">
+            
+            <div class="project-thumb">
+                <img src="/projects/imgs/spotify.png" alt="" loading="lazy" />
+            </div>
+            
+            <div class="project-text">
+                <div class="project-name">Spotify Discography Breakdown</div>
+                
+                <div class="project-description">MERN web application to see the trends of your favorite artist's songs using Spotify analysis features</div>
+                
+                <div class="project-meta">
+                    Jul 2023 · nodejs, mongodb, react, expressjs, d3
+                </div>
+            </div>
+        </a>
+        
+    </li>
+    
+    
+    <li class="project-item">
+        <a href="/projects/interactive-country-name.html" class="project-link">
+            
+            <div class="project-thumb">
+                <img src="/projects/imgs/country.png" alt="" loading="lazy" />
+            </div>
+            
+            <div class="project-text">
+                <div class="project-name">Interactive Country Name</div>
+                
+                <div class="project-description">interactive map for country names in different languages with grammatical genders</div>
+                
+                <div class="project-meta">
+                    May 2023 · js, d3
+                </div>
+            </div>
+        </a>
+        
+        <a href="/interaktiv-landernamen" target="_blank" class="project-external">Try it ↗</a>
+        
+    </li>
+    
+    
+    <li class="project-item">
+        <a href="/personal-website" class="project-link">
+            
+            <div class="project-thumb">
+                <img src="/projects/imgs/website.png" alt="" loading="lazy" />
+            </div>
+            
+            <div class="project-text">
+                <div class="project-name">Personal Website</div>
+                
+                <div class="project-description">Development timeline of my personal website</div>
+                
+                <div class="project-meta">
+                    May 2021 · html/css, php, jekyll
+                </div>
+            </div>
+        </a>
+        
+    </li>
+    
+</ul>
 
-<div class="writing-item">
-    <div class="content">
+    <p class="column-more"><a href="https://github.com/brainuser5705" target="_blank">More on GitHub <svg class="github-icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" /></svg> →</a></p>
+</section>
+
+<section class="column" id="writings">
+    <h2 class="column-label">Writings</h2>
+    
+
+<ul class="writing-list">
+    
+    <li class="writing-item">
         <a href="/writings/kr-shortcuts.html">
-            Apple Shortcuts for Korean learning
+            <span class="writing-text">
+                <span class="writing-name">
+                    Apple Shortcuts for Korean learning
+                </span>
+                
+                <span class="writing-description">Playing around with Shortcuts
+</span>
+                
+            </span>
+            <span class="writing-time">Oct 2025</span>
         </a>
-        <div class="description">
-            Playing around with Shortcuts
-        </div>
-        <div class="time">
-            Oct 21, 2025
-        </div>
-    </div>
-</div>
-
-<div class="writing-item">
-    <div class="content">
-        <a href="/writings/haskell-tutorial.html">
-            Haskell Notes
+    </li>
+    
+    <li class="writing-item">
+        <a href="/writings/cors.html">
+            <span class="writing-text">
+                <span class="writing-name">
+                    What is CORS?
+                </span>
+                
+                <span class="writing-description">what does it mean
+</span>
+                
+            </span>
+            <span class="writing-time">May 2025</span>
         </a>
-        <div class="description">
-            Notes from the book "Learn You a Haskell for Great Good!" by Miran Lipovača.
-        </div>
-        <div class="time">
-            
-        </div>
-    </div>
-</div>
+    </li>
+    
+</ul>
 
-<div class="writing-item">
-    <div class="content">
-        <a href="/writings/haskell-functions.html">
-            Haskell Functions
-        </a>
-        <div class="description">
-            functions in `Data.List`, `Data.Char`, `Map`, `Set`
-        </div>
-        <div class="time">
-            
-        </div>
-    </div>
-</div>
+</section>
 
-<div class="writing-item">
-    <div class="content">
-        <a href="/writings/haskell-99.html">
-            99 problems in Haskell
-        </a>
-        <div class="description">
-            explanations to the solutions of 99 problems in Haskell
-        </div>
-        <div class="time">
-            
-        </div>
-    </div>
-</div>
-
-        </div>
     </main>
+
+    <footer class="site-footer">
+        <span>Ashley Liew · 2021–2026</span>
+        <span>Built with Jekyll, hosted on GitHub Pages</span>
+    </footer>
 </body>
 
 </html>

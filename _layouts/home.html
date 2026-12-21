@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+{% include head.html %}
+
+<body class="home">
+    <!-- Intro "modal": fills the first screen, the lists sit below it -->
+    <section class="hero">
+        <div class="hero-body">
+            <h1 class="hero-title">{{ page.base-title }}</h1>
+            <p class="hero-description">{{ page.base-description }}</p>
+        </div>
+
+        <a href="#index" class="hero-scroll">See what I'm up to ↓</a>
+    </section>
+
+    <main id="index" class="index">
+        {{ content }}
+    </main>
+
+    <footer class="site-footer">
+        <span>Ashley Liew · 2021–{{ site.time | date: "%Y" }}</span>
+        <span>Built with Jekyll, hosted on GitHub Pages</span>
+    </footer>
+</body>
+
+</html>

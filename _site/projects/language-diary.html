@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&family=Noto+Sans+KR:wght@300..700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/assets/scss/base.css">
+    
+
+    <link rel="icon" href="/assets/images/poochie.png">
+    <title>Language Diary</title>
+</head>
+
+
+<body class="page">
+    <nav class="page-nav" id="page-nav" aria-hidden="true">
+        <div class="page-nav-inner">
+            <a href="/#projects" class="page-back" tabindex="-1">← Back</a>
+            <span class="page-nav-sep">·</span>
+            <span class="page-nav-title">Language Diary</span>
+        </div>
+    </nav>
+
+    <div class="page-top">
+        <a href="/#projects" class="page-back-top">← Back</a>
+    </div>
+
+    <article class="page-card">
+        <header class="page-header">
+            <h1 class="page-title">Language Diary</h1>
+            
+            <p class="page-description">An end-to-end full-stack project</p>
+            
+            
+            <p class="page-meta">Nov 2026</p>
+            
+        </header>
+
+        <div id="main-content">
+            <h1 id="system-design">System Design</h1>
+
+<h2 id="stack">Stack</h2>
+<ul>
+  <li><em>Frontend</em>: React</li>
+  <li><em>Backend</em>: Next.js</li>
+  <li><em>Database</em>: Postgres</li>
+  <li><em>Hosting</em>: AWS</li>
+</ul>
+
+<h2 id="other-features">Other features</h2>
+<ul>
+  <li><em>Auth</em></li>
+  <li><em>Connection pooler</em></li>
+</ul>
+
+<h2 id="design-decision">Design Decision</h2>
+
+<p>Decisions were made on the basis of “keeping things simple” and also learning new technologies that I’ve never used before.</p>
+<ul>
+  <li>React and Next.js were chosen to keep the entire application in one language: Typescript.</li>
+  <li>Postgres is free compared to other options, and has datatypes suitable for use case.</li>
+  <li>AWS to learn</li>
+</ul>
+
+<h3 id="why-nextjs-serverless-instead-of-a-separate-backend-service">Why Next.js (serverless) instead of a separate backend service?</h3>
+<ul>
+  <li></li>
+</ul>
+
+<p>–</p>
+
+<h1 id="ai-usage">AI Usage</h1>
+
+<p>The goal of this project is to build an application from end-to-end, learning how each part of the stack works and integrating them all together into one system. This can be done with AI, probably with one prompt even, but that defeats the real purpose to learn.</p>
+
+<p>The promise is to myself is to go through the documentation myself, and only asking AI for guidance or deep dives into the framework/language features and idiosyncrasies that comes up. The code should be written by me, and then reviewed by AI but ultimately approved by me. I will make note of where I used AI in the planning and development process.</p>
+
+<p>–</p>
+
+<h1 id="timeline">Timeline</h1>
+
+<h2 id="1130">11.30</h2>
+
+<h2 id="1129">11.29</h2>
+
+<h2 id="1128">11.28</h2>
+
+<ul>
+  <li>Read through React basics and Next.js tutorials, a lot of features and design decisions/scenarios to keep in mind</li>
+  <li>Focusing on Chp 1-5, MVP for today: local setup with navigation</li>
+</ul>
+
+<h2 id="20261127">2026.11.27</h2>
+
+<ul>
+  <li>Worked with Claude to determine the best tech stack and design approach for the application. The MVP right now is a full stack application with database connection deployed onto AWS with one healthcheck endpoint.</li>
+</ul>
+
+
+        </div>
+    </article>
+    <script>
+        (function () {
+            var nav = document.getElementById("page-nav");
+            var header = document.querySelector(".page-header");
+            if (!nav || !header || !("IntersectionObserver" in window)) return;
+            new IntersectionObserver(function (entries) {
+                var past = !entries[0].isIntersecting && entries[0].boundingClientRect.bottom < 0;
+                nav.classList.toggle("visible", past);
+                nav.setAttribute("aria-hidden", past ? "false" : "true");
+                nav.querySelector("a").tabIndex = past ? 0 : -1;
+            }).observe(header);
+        })();
+    </script>
+</body>
+
+</html>

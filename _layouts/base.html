@@ -1,52 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
-    <!-- Required meta tech -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+{% include head.html %}
 
-    <!-- Stylesheets -->
-    <link rel="stylesheet" href="/assets/scss/base.css">
-    {% for stylesheet-name in page.styles %}
-    <link rel="stylesheet" href="/assets/scss/{{ stylesheet-name }}.css">
-    {% endfor %}
-
-    <!-- Font style -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Noto+Sans+KR:wght@100..900&display=swap"
-        rel="stylesheet">
-
-    <title>{{ page.base-title }}</title>
-</head>
-
-<body>
-    <main>
-        <div id="header">
-            <div id="header-top">
-                <!-- depending on the page yaml, link back to projects or writings -->
-                <a href="{{ page.base-backlink }}" id="header-link"><img id="base-icon" src={{ page.base-icon-filename | default: "poochie.png" | prepend: "/assets/images/"}} /></a>
-                <nav id="header-nav">
-                    <ul>
-                        <li><a href="/#projects">Code Projects</a></li>
-                        <li><a href="/#writings">Writings</a></li>
-                        <li><a href="/korean-log.html">Learning Korean Log</a></li>
-                    </ul>
-                </nav>
-            </div>
-            <div id="header-container">
-                <div id="base-title">{{ page.base-title }}</div>
-                <div id="base-description">
-                    {{ page.base-description }}
-                </div>
-            </div>
+<body class="page">
+    <nav class="page-nav" id="page-nav" aria-hidden="true">
+        <div class="page-nav-inner">
+            <a href="{{ page.base-backlink | default: '/' }}" class="page-back" tabindex="-1">← Back</a>
+            <span class="page-nav-sep">·</span>
+            <span class="page-nav-title">{{ page.base-title }}</span>
         </div>
+    </nav>
+
+    <div class="page-top">
+        <a href="{{ page.base-backlink | default: '/' }}" class="page-back-top">← Back</a>
+    </div>
+
+    <article class="page-card">
+        <header class="page-header">
+            <h1 class="page-title">{{ page.base-title }}</h1>
+            {% if page.base-description %}
+            <p class="page-description">{{ page.base-description }}</p>
+            {% endif %}
+            {% if page.time %}
+            <p class="page-meta">{{ page.time | append: "-01" | date: "%b %Y" }}</p>
+            {% endif %}
+        </header>
+
         <div id="main-content">
             {{ content }}
         </div>
-    </main>
+    </article>
+    <script>
+        (function () {
+            var nav = document.getElementById("page-nav");
+            var header = document.querySelector(".page-header");
+            if (!nav || !header || !("IntersectionObserver" in window)) return;
+            new IntersectionObserver(function (entries) {
+                var past = !entries[0].isIntersecting && entries[0].boundingClientRect.bottom < 0;
+                nav.classList.toggle("visible", past);
+                nav.setAttribute("aria-hidden", past ? "false" : "true");
+                nav.querySelector("a").tabIndex = past ? 0 : -1;
+            }).observe(header);
+        })();
+    </script>
 </body>
 
 </html>

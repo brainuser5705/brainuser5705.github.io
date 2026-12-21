@@ -1,32 +1,304 @@
-@use 'project';
-@use 'writing';
+---
+---
 
-h2 {
-    margin-top: 2em;
-    margin-bottom: 1em;
-    font-size: 1.8em;
-    font-weight: 700;
-    color: #000000;
-    border-bottom: 1px solid #000000;
-    padding-bottom: 0.5em;
-    font-family: "JetBrains Mono", monospace;
-    text-align: center;
+/* Home page: intro card + two-column index (projects | writings) */
+
+$bg: #f0f0f0;
+$surface: #ffffff;
+$text: #18181b;
+$text-muted: #71717a;
+$text-faint: #a1a1aa;
+$line: #e4e4e7;
+
+$font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+$ease-out: cubic-bezier(.22, 1, .36, 1);
+
+$gutter: 60px;
+$max-width: 1180px;
+
+/* ---------- Hero "modal" ---------- */
+.hero {
+    position: relative;
+    margin: 12px;
+    min-height: calc(100vh - 24px);
+    min-height: calc(100svh - 24px);
+    background: $surface;
+    border-radius: 24px;
+    padding: 32px $gutter 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
-h2:first-of-type {
-    margin-top: 0;
-}
+.hero-body {
+    max-width: 860px;
+    padding: 48px 0;
+    margin: auto 0;
 
-@media (max-width: 768px) {
-    h2 {
-        font-size: 1.3em;
+    .hero-title {
+        font-size: clamp(40px, 7vw, 88px);
+        line-height: 1;
+        font-weight: 600;
+        letter-spacing: -0.04em;
+        margin: 0 0 24px;
+        animation: fade-up .8s $ease-out .1s backwards;
+    }
+
+    .hero-description {
+        font-size: clamp(18px, 2vw, 24px);
+        line-height: 1.45;
+        letter-spacing: -0.01em;
+        color: $text-muted;
+        max-width: 640px;
+        margin: 0;
+        animation: fade-up .8s $ease-out .2s backwards;
     }
 }
 
-@media (max-width: 480px) {
-    h2 {
-        font-size: 1.1em;
-        margin-top: 1.5em;
-        margin-bottom: 0.75em;
+.hero-scroll {
+    align-self: center;
+    font-family: $font-mono;
+    font-size: 12px;
+    color: $text-faint;
+    text-decoration: none;
+    transition: color .15s;
+    animation: fade-up .8s $ease-out .35s backwards;
+
+    &:hover { color: $text; }
+}
+
+/* ---------- Index: projects | writings ---------- */
+.index {
+    max-width: $max-width;
+    margin: 0 auto;
+    padding: 96px $gutter 64px;
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: 72px;
+    align-items: start;
+}
+
+.column {
+    scroll-margin-top: 24px;
+}
+
+/* "What I'm working on" spans both columns */
+.current {
+    grid-column: 1 / -1;
+}
+
+.current-list .writing-name {
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+}
+
+.column-label {
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1.2;
+    color: $text;
+    margin: 0 0 8px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid $text;
+}
+
+.column-more {
+    margin: 20px 0 0;
+    font-family: $font-mono;
+    font-size: 12px;
+
+    a {
+        color: $text-muted;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        &:hover { color: $text; }
+    }
+
+    .github-icon {
+        width: 14px;
+        height: 14px;
+    }
+}
+
+.column-subtitle {
+    margin-left: 8px;
+    font-size: 14px;
+    font-weight: 400;
+    font-style: italic;
+    letter-spacing: 0;
+    color: $text-faint;
+}
+
+.project-list,
+.writing-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Projects (left) */
+.project-item {
+    position: relative;
+    border-bottom: .5px solid #c8c8cc;
+
+    .project-link {
+        display: flex;
+        gap: 20px;
+        padding: 18px 0;
+        text-decoration: none;
+        color: inherit;
+    }
+
+    .project-thumb {
+        flex: 0 0 148px;
+        aspect-ratio: 4 / 3;
+        border-radius: 10px;
+        overflow: hidden;
+        background: #e4e4e7;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform .4s $ease-out;
+        }
+    }
+
+    .project-text {
+        min-width: 0;
+        padding-top: 2px;
+    }
+
+    .project-name {
+        font-size: 17px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        line-height: 1.3;
+        transition: color .15s;
+    }
+
+    .project-description {
+        color: $text-muted;
+        margin-top: 4px;
+    }
+
+    .project-meta {
+        font-family: $font-mono;
+        font-size: 12px;
+        color: $text-faint;
+        margin-top: 8px;
+    }
+
+    .project-external {
+        position: absolute;
+        right: 0;
+        top: 18px;
+        font-family: $font-mono;
+        font-size: 12px;
+        color: $text-muted;
+        text-decoration: none;
+        background: $surface;
+        border-radius: 999px;
+        padding: 2px 10px;
+        transition: background .15s, color .15s;
+
+        &:hover { background: $text; color: $surface; }
+    }
+
+    &:hover {
+        .project-thumb img { transform: scale(1.04); }
+        .project-name { color: $text-muted; }
+    }
+}
+
+/* Writings (right) */
+.writing-item {
+    border-bottom: .5px solid #c8c8cc;
+
+    a {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 16px;
+        padding: 14px 0;
+        text-decoration: none;
+        color: inherit;
+    }
+
+    .writing-text {
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .writing-name {
+        font-weight: 500;
+        transition: color .15s;
+    }
+
+    .writing-description {
+        color: $text-muted;
+        font-size: 14px;
+    }
+
+    .writing-time {
+        flex-shrink: 0;
+        font-family: $font-mono;
+        font-size: 12px;
+        color: $text-faint;
+        white-space: nowrap;
+    }
+
+    a:hover .writing-name { color: $text-muted; }
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+    max-width: $max-width;
+    margin: 0 auto;
+    padding: 24px $gutter 48px;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    font-family: $font-mono;
+    font-size: 12px;
+    color: $text-faint;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+    .index {
+        grid-template-columns: 1fr;
+        gap: 56px;
+    }
+}
+
+@media (max-width: 640px) {
+    .hero {
+        margin: 8px;
+        min-height: calc(100svh - 16px);
+        padding: 20px 24px 28px;
+        border-radius: 18px;
+    }
+
+    .index { padding: 56px 20px 40px; }
+
+    .project-item {
+        .project-thumb { flex-basis: 96px; }
+        .project-external { position: static; display: inline-block; margin: -8px 0 16px 116px; }
+    }
+
+    .site-footer {
+        flex-direction: column;
+        padding: 16px 20px 32px;
     }
 }
