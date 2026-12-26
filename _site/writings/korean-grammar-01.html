@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&family=Noto+Sans+KR:wght@300..700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/assets/scss/base.css">
+    
+
+    <link rel="icon" href="/assets/images/poochie.png">
+    <title>-까요? vs -래요?</title>
+</head>
+
+
+<body class="page">
+    <nav class="page-nav" id="page-nav" aria-hidden="true">
+        <div class="page-nav-inner">
+            <a href="/#writings" class="page-back" tabindex="-1">← Back</a>
+            <span class="page-nav-sep">·</span>
+            <span class="page-nav-title">-까요? vs -래요?</span>
+        </div>
+    </nav>
+
+    <div class="page-top">
+        <a href="/#writings" class="page-back-top">← Back</a>
+    </div>
+
+    <article class="page-card">
+        <header class="page-header">
+            <h1 class="page-title">-까요? vs -래요?</h1>
+            
+            <p class="page-description">When making a suggestion, in what situations would you use -까요? vs -래요?</p>
+            
+            
+            <p class="page-meta">Dec 2026</p>
+            
+        </header>
+
+        <div id="main-content">
+            <p>Let’s illustrate the difference with two different scenes.</p>
+
+<p><strong>Scene A</strong>: You’re hanging out with your friend and don’t have any plans for the rest of the day. You want to keep spending time with your friend. You don’t have anything particular you want to do, so you ask:</p>
+
+<p>영화를 볼<strong>까요</strong>?</p>
+
+<p><strong>Scene B</strong>: Same situation, but this time, you remember the 7th Robert Pattison movie of the year just came out. You already watched all his other movies and think it would be nice for your friend to come along with you, so you ask:</p>
+
+<p>영화를 불<strong>래요</strong>?</p>
+
+<p>In Scene A, you came up with an idea but open to suggestions from your friend/listener. In Scene B, you also have an idea but your suggestion has more intention and specifically asking yes/no to watching a movie together.</p>
+
+<hr />
+
+<h2 id="other-usages">Other usages</h2>
+
+<p>-까요 doesn’t have to be about doing something together:</p>
+
+<p><strong>Scene C</strong>: You’re with your friend, but asking for their opinion on a shirt you’re eyeing:</p>
+
+<p>이거 셔츠를 살<strong>까요</strong>?</p>
+
+<p><strong>Scene D</strong>: You’re alone this time because your friend is waiting in line for Jelly Cat, so you think to yourself:</p>
+
+<p>이거 셔츠를 살<strong>까요</strong>?</p>
+
+<hr />
+
+<p><em>Note</em>: -래요 is also used to tell someone you intend to do something, but this is out of the scope for this grammar pattern of suggesting.</p>
+
+
+        </div>
+    </article>
+    <script>
+        (function () {
+            var nav = document.getElementById("page-nav");
+            var header = document.querySelector(".page-header");
+            if (!nav || !header || !("IntersectionObserver" in window)) return;
+            new IntersectionObserver(function (entries) {
+                var past = !entries[0].isIntersecting && entries[0].boundingClientRect.bottom < 0;
+                nav.classList.toggle("visible", past);
+                nav.setAttribute("aria-hidden", past ? "false" : "true");
+                nav.querySelector("a").tabIndex = past ? 0 : -1;
+            }).observe(header);
+        })();
+    </script>
+</body>
+
+</html>
